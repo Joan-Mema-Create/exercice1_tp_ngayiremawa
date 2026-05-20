@@ -1,4 +1,4 @@
-# ma_premiere_app_amina
+# exercice1_tp_ngayiremawa
 
 A new Flutter project.
 
